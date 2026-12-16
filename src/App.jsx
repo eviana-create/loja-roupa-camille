@@ -68,7 +68,7 @@ function Home() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/loja-roupa-camille">
       <CarrinhoProvider>
         <ScrollToTop />
 
