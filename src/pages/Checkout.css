@@ -414,3 +414,36 @@
 .cep-status.erro {
   color: #9a5c5c;
 }
+/* =========================================
+   OPÇÕES DESABILITADAS
+========================================= */
+
+.checkout-opcao.desabilitado,
+.checkout-pagamento.desabilitado {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #f5f5f5;
+}
+
+.checkout-opcao.desabilitado strong,
+.checkout-pagamento.desabilitado strong {
+  color: #777;
+}
+
+.checkout-opcao.desabilitado span,
+.checkout-pagamento.desabilitado span {
+  color: #999;
+}
+
+.checkout-pagamento small {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #888;
+}
+
+.checkout-opcao:disabled,
+.checkout-pagamento:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
